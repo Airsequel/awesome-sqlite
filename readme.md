@@ -81,6 +81,7 @@ Check out [sqlite.org/famous](https://www.sqlite.org/famous.html) for a more com
 - [sqlite-wasm-webrtc](https://github.com/adhamsalama/sqlite-wasm-webrtc) - Peer-to-peer collaborative database editing & sharing in the browser.
 - [sqlitefeed](https://github.com/yeet-src/sqlitefeed) - `tail -f` for SQLite that live-streams every statement, bound value, and per-step latency from any process using libsqlite3, without modifying the traced apps.
 - [syntaqlite](https://github.com/lalitMaganti/syntaqlite) - Fast parser, formatter, static analyzer, and language server for SQLite SQL.
+- [ZeroSQLite](https://github.com/Liebreich-Software/zerosqlite) - Zero-dependency pure-JS SQLite 3 binary page/B-tree reader (no WASM/SQL engine) for VS Code/Open VSX, schema diff, and masked PII/secret SARIF 2.1.0 CLI/GitHub Action (free core; optional one-time Pro/Team/Org tiers).
 
 
 ## Extensions
